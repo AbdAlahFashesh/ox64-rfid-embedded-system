@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ox64 &middot; Live Control Panel</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Ox64 Control Panel</h1>
+    <p class="subtitle">Milestone 3 &mdash; live sensors &amp; actuators over REST</p>
+  </header>
+
+  <main class="grid">
+
+    <section class="card"><footer>
+    <p>Endpoints: <code>GET /api/status</code> &middot; <code>GET/POST /api/led</code>
+       &middot; <code>GET /api/button</code> &middot; <code>GET /api/rfid</code></p>
+  </footer>
+      <h2>Button <span class="badge" id="button-badge">&mdash;</span></h2>
+      <p class="hint">GPIO28 &middot; input</p>
+      <div class="indicator" id="button-indicator"></div>
+    </section>
+
+    <section class="card">
+      <h2>RFID Reader <span class="badge" id="rfid-badge">&mdash;</span></h2>
+      <p class="hint">RC522 &middot; input</p>
+      <p class="uid" id="rfid-uid">No card scanned yet</p>
+      <p class="ts" id="rfid-ts"></p>
+    </section>
+
+    <section class="card">
+      <h2>LED <span class="badge" id="led-badge">&mdash;</span></h2>
+      <p class="hint">GPIO24 &middot; output</p>
+      <button id="led-toggle" class="toggle-btn">Toggle LED</button>
+    </section>
+
+  </main>
+
+
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
